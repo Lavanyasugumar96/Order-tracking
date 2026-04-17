@@ -1,0 +1,29 @@
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.step {
+  text-align: center;
+  flex: 1;
+}
+
+.circle {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #ddd;
+  margin: auto;
+  line-height: 35px;
+}
+
+.circle.active {
+  background: #22c55e;
+  color: white;
+}
+
+.active-text {
+  color: #22c55e;
+  font-weight: bold;
+}
